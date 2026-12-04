@@ -1,0 +1,23 @@
+# Build output
+target/
+*.class
+
+# Database runtime (dibuat otomatis saat aplikasi jalan)
+*.db
+*.db-journal
+tokobuah.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
+hs_err_pid*
